@@ -1,0 +1,100 @@
+{
+ "drawing": "Consoles/1990-1999/940238/1994 - 940238-03-012 - POWER INTERFACE PANEL - DRN DRG - ISS 2.jpg",
+ "version": 1,
+ "trace": "_traces/4613f95238d19094.svg",
+ "sheet": {
+  "number": "D 940238-03-012",
+  "title": "POWER INTERFACE / PANEL",
+  "dtype": "03",
+  "type": "mechanical",
+  "size": "D",
+  "size_assumed": false,
+  "rotate": 0,
+  "px": [2000, 1296],
+  "mm": [863.6, 559.6],
+  "mm_per_px": 0.4318
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 15.1, 846.8, 513.8],
+ "outlines": {
+  "line": {"rings": 259, "straight": {"n": 1773, "mm": 11185.6}, "curved": {"n": 343, "mm": 811.1}},
+  "text": {"rings": 168, "straight": {"n": 1053, "mm": 2148.4}, "curved": {"n": 330, "mm": 839.1}},
+  "tb": {"rings": 12, "straight": {"n": 112, "mm": 288.6}, "curved": {"n": 27, "mm": 65.7}}
+ },
+ "centre_lines": {
+  "layers": {
+   "line": {"paths": 1780, "straight": {"n": 2049, "mm": 5703.6}, "curved": {"n": 9, "mm": 14.7}},
+   "text": {"paths": 1157, "straight": {"n": 1434, "mm": 1553.5}, "curved": {"n": 0, "mm": 0.0}},
+   "tb": {"paths": 208, "straight": {"n": 237, "mm": 747.1}, "curved": {"n": 0, "mm": 0.0}}
+  },
+  "closed_paths": 83,
+  "orientation": {"horizontal": {"n": 944, "mm": 4101.4}, "vertical": {"n": 974, "mm": 1838.2}, "diagonal": {"n": 1802, "mm": 2064.5}},
+  "note": "straight runs by direction (within 5°); curved = runs that fit a circle"
+ },
+ "circles": [
+  {"c": [558.3, 329.5], "r": 2.5, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [753.6, 21.4], "r": 2.3, "kind": "arc", "span": 218, "from": ["centre line"], "start": 102},
+  {"c": [98.6, 40.8], "r": 1.4, "kind": "arc", "span": 250, "from": ["centre line"], "start": 305}
+ ],
+ "boxes": [
+  {"mm": [318.7, 371.2, 320.8, 374.4], "w": 2.2, "h": 3.1, "from": "ring"},
+  {"mm": [578.6, 357.1, 580.8, 360.6], "w": 2.2, "h": 3.5, "from": "ring"},
+  {"mm": [214.6, 253.9, 596.6, 341.0], "w": 382.0, "h": 87.1, "from": "ring"},
+  {"mm": [354.4, 285.0, 392.9, 309.6], "w": 38.5, "h": 24.6, "from": "ring"},
+  {"mm": [519.3, 285.4, 557.9, 309.6], "w": 38.5, "h": 24.2, "from": "ring"},
+  {"mm": [252.6, 284.6, 291.0, 309.2], "w": 38.4, "h": 24.6, "from": "ring"},
+  {"mm": [396.4, 218.5, 398.6, 221.5], "w": 2.2, "h": 3.0, "from": "ring"},
+  {"mm": [405.9, 199.5, 410.6, 202.5], "w": 4.7, "h": 3.0, "from": "ring"},
+  {"mm": [738.8, 72.1, 835.5, 77.7], "w": 96.7, "h": 5.6, "from": "ring", "words": ["REYSID\""], "in_title_block": true},
+  {"mm": [696.1, 54.0, 845.9, 71.7], "w": 149.8, "h": 17.7, "from": "ring", "words": ["WARD-BECK SYSTEMS", "WBS"], "in_title_block": true},
+  {"mm": [696.1, 47.9, 730.6, 53.5], "w": 34.5, "h": 5.6, "from": "ring", "in_title_block": true},
+  {"mm": [731.5, 28.5, 845.9, 53.5], "w": 114.4, "h": 25.0, "from": "ring", "words": ["POWER INTERFACE", "PANEL"]},
+  {"mm": [696.1, 41.5, 730.6, 47.1], "w": 34.5, "h": 5.6, "from": "ring"},
+  {"mm": [68.0, 38.9, 73.0, 41.9], "w": 5.0, "h": 3.0, "from": "ring"},
+  {"mm": [95.0, 38.8, 97.3, 41.9], "w": 2.3, "h": 3.1, "from": "ring"},
+  {"mm": [100.0, 38.9, 102.4, 41.9], "w": 2.5, "h": 3.0, "from": "ring"},
+  {"mm": [102.8, 38.9, 104.9, 41.9], "w": 2.2, "h": 3.0, "from": "ring"},
+  {"mm": [137.7, 38.9, 140.0, 41.9], "w": 2.3, "h": 3.0, "from": "ring"},
+  {"mm": [140.3, 38.9, 144.7, 41.9], "w": 4.3, "h": 3.0, "from": "ring"},
+  {"mm": [696.1, 35.0, 730.6, 40.6], "w": 34.5, "h": 5.6, "from": "ring"},
+  {"mm": [63.0, 34.1, 65.2, 37.6], "w": 2.2, "h": 3.5, "from": "ring"},
+  {"mm": [134.3, 34.4, 141.2, 37.6], "w": 6.9, "h": 3.1, "from": "ring"},
+  {"mm": [144.7, 34.5, 147.2, 37.1], "w": 2.6, "h": 2.6, "from": "ring"},
+  {"mm": [696.1, 28.5, 730.6, 34.5], "w": 34.5, "h": 6.0, "from": "ring"},
+  {"mm": [696.1, 16.0, 713.8, 28.1], "w": 17.7, "h": 12.1, "from": "ring"},
+  {"mm": [714.2, 22.5, 749.2, 28.1], "w": 35.0, "h": 5.6, "from": "ring"},
+  {"mm": [760.4, 16.0, 829.9, 28.1], "w": 69.5, "h": 12.1, "from": "ring", "words": ["940238-03-012"]},
+  {"mm": [830.8, 16.0, 845.9, 28.1], "w": 15.1, "h": 12.1, "from": "ring"},
+  {"mm": [715.1, 23.3, 718.1, 26.3], "w": 3.0, "h": 3.0, "from": "ring"}
+ ],
+ "text": {
+  "words": 16,
+  "lines": [
+   {"mm": [546.2, 370.9, 557.9, 375.2], "text": "REO D"},
+   {"mm": [62.2, 73.4, 163.7, 81.1], "text": "MATERIAL: CRS 0.059 THICK."},
+   {"mm": [777.2, 73.0, 794.5, 77.3], "text": "REYSID\""},
+   {"mm": [62.2, 60.5, 83.8, 67.2], "text": "FINISH:"},
+   {"mm": [85.9, 59.6, 168.8, 68.2], "text": "SAND 120 CRIT AND PAINT"},
+   {"mm": [705.6, 58.3, 738.8, 67.9], "text": "WBS"},
+   {"mm": [751.8, 58.3, 840.3, 69.3], "text": "WARD-BECK SYSTEMS"},
+   {"mm": [85.9, 52.7, 183.1, 61.3], "text": "TEXTURED GREY TEXCOTE VINYL."},
+   {"mm": [753.9, 41.0, 820.0, 49.7], "text": "POWER INTERFACE"},
+   {"mm": [69.1, 34.1, 94.1, 38.4], "text": "TOLERANCZS"},
+   {"mm": [774.6, 32.4, 798.4, 41.0], "text": "PANEL"},
+   {"mm": [714.6, 16.8, 746.2, 21.2], "text": "Cd1E494718412"},
+   {"mm": [764.7, 16.0, 825.2, 24.6], "text": "940238-03-012"}
+  ]
+ },
+ "title_block": {"mm": [688.2, 47.1, 857.6, 80.2], "from": "title-block words (training set)", "text": ["REYSID\"", "WBS", "WARD-BECK SYSTEMS"]},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** mechanical D 940238-03-012, size D 864 × 560 mm, 2000 × 1296 px traced (0.432 mm/px)",
+  "- **Ink extent:** 0–847 mm across, 15–514 mm up",
+  "- **Outlines:** line 259 rings, 1,773 straight (11,186 mm) / 343 curved (811 mm); text 168 rings, 1,053 straight (2,148 mm) / 330 curved (839 mm); tb 12 rings, 112 straight (289 mm) / 27 curved (65.7 mm)",
+  "- **Centre lines:** 3,145 paths (83 closed); straight 8,004 mm, curved 14.7 mm; horizontal 4,101 mm, vertical 1,838 mm, diagonal 2,064 mm",
+  "- **Circles and arcs:** 1 circles, 2 arcs; largest r 2.5 @ (558.3, 329.5)",
+  "- **Closed boxes:** 29 (3 in the title block); named: POWER INTERFACE PANEL; 940238-03-012",
+  "- **Words (OCR):** 16 in 13 lines: REO D · MATERIAL: CRS 0.059 THICK. · REYSID\" · FINISH: · SAND 120 CRIT AND PAINT · WBS · WARD-BECK SYSTEMS · TEXTURED GREY TEXCOTE VINYL. · POWER INTERFACE · TOLERANCZS · PANEL · Cd1E494718412",
+  "- **Title block:** (688, 47)–(858, 80) mm: REYSID\" · WBS · WARD-BECK SYSTEMS"
+ ]
+}
